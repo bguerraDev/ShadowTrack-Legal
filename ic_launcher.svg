@@ -1,0 +1,23 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="store_bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14171F"/>
+      <stop offset="100%" stop-color="#08090D"/>
+    </linearGradient>
+    <linearGradient id="store_trail" x1="161.056" y1="120.583" x2="419.49" y2="303.199" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#80D4F8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#4FA8E0" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="504" height="504" rx="112" fill="url(#store_bg)" stroke="#222733" stroke-width="4"/>
+  <g transform="translate(256 256) scale(0.92) translate(-258 -260)">
+    <path d="M178.221 311.996C145.117 245.789 156.152 146.479 244.428 124.41C332.704 102.341 387.876 179.582 332.704 256.824C288.566 323.03 200.29 300.961 211.324 356.134C222.359 411.306 288.566 400.272 354.773 367.168"
+          stroke="url(#store_trail)"
+          stroke-width="20"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+    <circle cx="178.221" cy="311.996" r="18" fill="#FFFFFF"/>
+    <circle cx="178.221" cy="311.996" r="7.8" fill="#80D4F8"/>
+  </g>
+</svg>
