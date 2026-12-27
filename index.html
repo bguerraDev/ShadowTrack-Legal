@@ -209,7 +209,7 @@
     </main>
 
     <footer>
-      &copy; 2026 Shadow Track &mdash; bguerraDev
+      &copy; <span id="year">2026</span> Shadow Track &mdash; bguerraDev
     </footer>
   </div>
 
@@ -222,6 +222,7 @@
       document.getElementById('btn-es').classList.toggle('active', lang === 'es');
       document.documentElement.lang = lang;
     }
+    document.getElementById('year').textContent = new Date().getFullYear();
     if (navigator.language && navigator.language.toLowerCase().startsWith('es')) {
       setLang('es');
     }
