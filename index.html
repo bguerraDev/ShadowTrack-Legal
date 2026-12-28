@@ -139,6 +139,7 @@
       <div class="card">
         <h2>2. System Permissions & Why They Are Used</h2>
         <ul>
+          <li><strong>Audio / Microphone (<code>RECORD_AUDIO</code>, optional):</strong> Used strictly on-device to read live frequency spectrum data of currently playing music (via Android's <code>Visualizer</code> API) when you enable the audio wave visualizer. No audio or voice is ever recorded, stored, or transmitted.</li>
           <li><strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>):</strong> Used exclusively on-device to bind to active Android <code>MediaSession</code> controllers, display the currently playing track metadata (title, artist, album art), and dispatch playback commands (Play/Pause, Next, Previous). Shadow Track never reads, logs, or transmits your personal notifications or messages.</li>
           <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used strictly to allow the black AMOLED gesture screen to appear reliably over the lock screen while music is playing.</li>
           <li><strong>Ignore Battery Optimizations (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>):</strong> Prevents Android Doze mode from terminating the background screen-state listener during playback.</li>
@@ -180,6 +181,7 @@
       <div class="card">
         <h2>2. Permisos del Sistema y su Finalidad</h2>
         <ul>
+          <li><strong>Audio / Micrófono (<code>RECORD_AUDIO</code>, opcional):</strong> Se utiliza únicamente en el dispositivo para leer el espectro de frecuencias de la música en reproducción (mediante la API <code>Visualizer</code> de Android) cuando activas el visualizador de ondas. Nunca se graba, almacena ni transmite ningún audio ni voz.</li>
           <li><strong>Acceso a notificaciones (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>):</strong> Se utiliza exclusivamente en local para enlazar las sesiones multimedia activas de Android (<code>MediaSession</code>), mostrar los metadatos de la canción actual (título, artista, carátula) y enviar comandos de reproducción (Play/Pausa, Siguiente, Anterior). Shadow Track nunca lee, guarda ni transmite tus notificaciones o mensajes personales.</li>
           <li><strong>Mostrar sobre otras aplicaciones (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Se utiliza estrictamente para permitir que el lienzo negro AMOLED de gestos se muestre de forma fiable sobre la pantalla de bloqueo mientras suena música.</li>
           <li><strong>Ignorar optimización de batería (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>):</strong> Evita que el modo Doze de Android cierre el servicio en segundo plano durante la reproducción.</li>
